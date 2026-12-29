@@ -2,9 +2,7 @@ name: Global Format Check
 
 # This workflow checks the formatting of the codebase using pre-commit hooks.
 
-on:
-  push:
-
+on: push
 jobs:
   format-check:
     name: Format Check
